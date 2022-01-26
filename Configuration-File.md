@@ -57,7 +57,7 @@ Questionnaires are objects in the `data` array. The following keys are used to d
 * `active`: Whether or not the questionnaire is used in the study. If set to `false` the questionnaire will be ignored by the device. This can be useful if you want to disable a configured questionnaire but want to keep the configuration for a later study, etc...
 * `event`: For event-based scheduling. Will add the questionnaire to a list of event-based questionnaires that are always available for the participant to select. Use this if the participant should be able to start the questionnaire on their own. Can be used in addition to notifications.
 * `alarms`: An array of the time configurations for when notifications for the questionnaire should be triggered. See further down below how these times are configured.
-* `items`: An array with definitions for individual items. See the entry for item configurations (coming soon) for details.
+* `items`: An array with definitions for individual items. See the entry for [Item Definitions](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM/wiki/Item-Configuration) for details.
 
 ### Notification Configuration
 
