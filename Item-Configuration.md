@@ -1,5 +1,3 @@
-# Item Configuration
-
 Configuring items is patr of the overall configuration. To see more on that go to [Configuration File](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM/wiki/Configuration-File)
 
 Items are defined as JSON objects within a questionnaire definitons `items` array. All items share the following common keys:
