@@ -1,4 +1,4 @@
-Welcome to the ESM-Firmware-for-T-Watch-2020-V2 wiki!
+Welcome to the TWatch-2020-ESM wiki!
 
 This wiki will walk you through setting up and configuring a Lilygo T-Watch 2020 Version 2 with our firmware for collecting in-situ self-report data.
 If you want to get a new device ready (or update a device's firmware to a newer version) take a look at [Flashing the Firmware](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM/wiki/Flashing-the-Firmware). If you intend to use the workaround for using a Version 1 device or want to use a Version 2 device without a micro-SD card, you canfind information on that under [Using SPIFFS](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM/wiki/Using-SPIFFS-(for-using-V1)).
