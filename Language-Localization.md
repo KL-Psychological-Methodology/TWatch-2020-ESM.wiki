@@ -1,5 +1,3 @@
-# Language Localization
-
 Most of the text the participants will see is likely already localized, as it is pulled from _config.json_.
 However, some default strings are hard coded, like the word "continue", or the text shown on a notification. These can be localized using a separate file, which needs to be called _locale.json_, and be placed in the micro-SD card's root directory alongside _config.json_. This is separate from the study configuration file as this is unlikely to change from study to study, while the configuration file will change, meaning you likely will need to take care of this localization fil only once.
 
