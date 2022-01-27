@@ -29,11 +29,26 @@ A VAS type item is defined by setting `"type": "likert"`. The following addition
 
 ## Numeric
 
-Description coming soon
+This item type allows for numeric responses. It consists of a number display in which on of the digits is highlighted. Participants can tap digits to highligt them. Two buttons then allow the participant to increment or decrement the selected digit.
+
+The initial value will either be 0, or the set minimum value, if it is higher.
+
+A numeric type item is defined by setting `"type": "numeric"`. The following additional keys are used to define a numeric type item:
+
+* `digits`: The number of digits.
+* `min_val`: The minimum number that can be entered. This is an integer number.
+* `max_val`: The maximum number that can be entered. This is an integer number.
+* `dot_pos`: The position of the point, counted from the right. Omit or set to 0 for integer input. Note that this is for display only, and the logged value will ignore this. To resore the value inputed, you will need to divide the value from the response file by 10^`dot_pos`.
 
 ## Options
 
-Description coming soon
+The options type item allows to display multiple text options for the participant to choose from, similar to a dropdown menu. These options are presented in a roller, with up to three options visible at a time and the middle (selected) option highlighted. The participant can navigate it by swiping through the options.
+
+A options type item is defined by setting `"type": "option"`. Only one other key is used to define a options type item:
+
+* `options`: This defines the options in a single string, with the different options being separated by `\n`. E.g., to define the options "yes", "no", "no answer", you would set `"options": "yes\nno\nno answer".
+
+Note that the identifyer for the item type is "option" (singular), while the key to define actual response options is "options" (plural).
 
 ## Text
 
