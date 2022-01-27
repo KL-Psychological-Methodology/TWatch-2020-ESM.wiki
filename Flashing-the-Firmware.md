@@ -1,5 +1,3 @@
-# Flashing the Firmware
-
 If you have a new T-Wach 2020 (favorably V2) the first thing you need to do to get started with the firmware is to get it flashed onto the watch. If you later want to update the watch with a newer version of the firmware, the process will be the same.
 
 Here we want to present two ways to flash the firmware on the watch: The Espressif Flash Download Tool (only available on Windows) and using PlatformIO on Visual Studio Code.
