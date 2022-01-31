@@ -2,6 +2,8 @@
 
 The device is configured via a configuration file on it's micro-SD card. Make sure the micro-SD card is formatted as FAT32. The configuration file needs to be called _config.json_ and be placed in the micro-SD card's root directory. This is the name and location the device will expect, so anything else will not work.
 
+We recommend using our Configuration Tool (found at https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM-Configuration-App) to generate the configuration files.
+
 ## Configuration File Format
 
 The configuration file is written in JSON format (JavaScript Object Notation). It is a plain text file, and can be opened and edited with any text editor, although we recommend a code editor that recognizes the format if you want to edit it directly, as even small errors can cause invalid JSON syntax and thus unexpected behavior of the device. A good code editor will alert you to syntactic errors in the format.
