@@ -58,6 +58,7 @@ Questionnaires are objects in the `data` array. The following keys are used to d
 * `event`: For event-based scheduling. Will add the questionnaire to a list of event-based questionnaires that are always available for the participant to select. Use this if the participant should be able to start the questionnaire on their own. Can be used in addition to notifications.
 * `alarms`: An array of the time configurations for when notifications for the questionnaire should be triggered. See further down below how these times are configured.
 * `items`: An array with definitions for individual items. See the entry for [Item Definitions](https://github.com/KL-Psychological-Methodology/TWatch-2020-ESM/wiki/Item-Configuration) for details.
+* `randomize`: An array of arrays defining ranges of items to be randomized. Each subarray needs to have exactly two integer members, defining the start index and end index of the randomization range (with the first item being counted as item 1). Items in these ranges will be presented in a randomized order. E.g., if the first and seventh item have instruction text, and should always be presented at those positins, but the five items following each of those (i.e., items 2 to 6 and items 8 to 12) should be presented in random order, then this can be defined using `"randomize": [[2, 6], [8, 12]]`.
 
 ### Notification Configuration
 
