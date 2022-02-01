@@ -4,6 +4,7 @@ Items are defined as JSON objects within a questionnaire definitons `items` arra
 
 * `item`: The item's name. This is used to identify the item in the response file. This name is never shown to the participant, so using shortcodes is ok.
 * `prompt`: Each item has an instruction text defined by this key.
+* `mandatory`: A boolean value indicating if the item can be skipped without input.
 * `type`: This defines the items type, and what other keys are expected. The available item types are Likert scale, visual analogue scale, numeric, options, and text. See below for detailed explanations of the individual item types.
 
 ## Likert Scale
